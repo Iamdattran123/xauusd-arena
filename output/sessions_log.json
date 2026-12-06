@@ -1,20 +1,5 @@
 [
   {
-    "time": "2026-10-13 13:30:58",
-    "tf": "1h",
-    "price": 4189.92,
-    "price_src": "Binance (data-api.binance.vision) · PAXG (≈spot)",
-    "price_quality": "crypto_spot",
-    "consensus": 0.2603234190008663,
-    "verdict": "MUA NHẸ 📈",
-    "target": 4263.021773114758,
-    "p10": 4065.445015745837,
-    "p90": 4481.786814442605,
-    "prob_up": 0.66,
-    "market_open": true,
-    "trader_action": "long"
-  },
-  {
     "time": "2026-10-13 20:03:54",
     "tf": "1h",
     "price": 4164.200195,
@@ -3011,6 +2996,21 @@
     "p10": 3615.213530519231,
     "p90": 4404.946162879138,
     "prob_up": 0.7166666666666667,
+    "market_open": false,
+    "trader_action": "closed"
+  },
+  {
+    "time": "2026-12-06 17:11:15",
+    "tf": "1h",
+    "price": 3795.149902,
+    "price_src": "gold-api.com · XAU spot",
+    "price_quality": "spot",
+    "consensus": 0.09603658536585369,
+    "verdict": "TRUNG LẬP ↔️",
+    "target": 3835.7377521314015,
+    "p10": 3652.4810008369263,
+    "p90": 4020.999293481974,
+    "prob_up": 0.6066666666666667,
     "market_open": false,
     "trader_action": "closed"
   }
