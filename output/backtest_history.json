@@ -1,22 +1,5 @@
 [
   {
-    "time": "2026-08-26 06:42:36",
-    "tf": "1h",
-    "trades": 176,
-    "win_rate": 59.7,
-    "total_return_pct": 19.86,
-    "profit_factor": 1.27,
-    "max_drawdown_pct": 46.54,
-    "points": 10,
-    "skipped": 59,
-    "filtered": true,
-    "consensus": 0.21115252293577982,
-    "verdict": "MUA NHẸ 📈",
-    "target": 4735.515247727922,
-    "market_open": true,
-    "price_quality": "spot"
-  },
-  {
     "time": "2026-08-26 07:43:32",
     "tf": "1h",
     "trades": 177,
@@ -8496,6 +8479,23 @@
     "consensus": -0.4586768521187662,
     "verdict": "BÁN MẠNH 📉",
     "target": 3535.395141280558,
+    "market_open": false,
+    "price_quality": "spot"
+  },
+  {
+    "time": "2026-12-20 06:21:07",
+    "tf": "1h",
+    "trades": 220,
+    "win_rate": 44.1,
+    "total_return_pct": -29.73,
+    "profit_factor": 0.44,
+    "max_drawdown_pct": 30.06,
+    "points": 10,
+    "skipped": 15,
+    "filtered": true,
+    "consensus": -0.4602505760368665,
+    "verdict": "BÁN MẠNH 📉",
+    "target": 3559.0929826821844,
     "market_open": false,
     "price_quality": "spot"
   }
