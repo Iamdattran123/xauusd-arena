@@ -1,20 +1,5 @@
 [
   {
-    "time": "2026-10-23 09:05:23",
-    "tf": "1h",
-    "price": 4025.0,
-    "price_src": "gold-api.com · XAU spot",
-    "price_quality": "spot",
-    "consensus": 0.20840605002908666,
-    "verdict": "MUA NHẸ 📈",
-    "target": 4164.085038822795,
-    "p10": 3830.2822849191357,
-    "p90": 4503.766981398354,
-    "prob_up": 0.68,
-    "market_open": true,
-    "trader_action": "closed"
-  },
-  {
     "time": "2026-10-23 14:40:45",
     "tf": "1h",
     "price": 3993.699951,
@@ -3011,6 +2996,21 @@
     "p10": 3447.573384527723,
     "p90": 3807.669040769557,
     "prob_up": 0.4666666666666667,
+    "market_open": false,
+    "trader_action": "closed"
+  },
+  {
+    "time": "2026-12-25 17:46:50",
+    "tf": "1h",
+    "price": 3636.98999,
+    "price_src": "gold-api.com · XAU spot",
+    "price_quality": "spot",
+    "consensus": 0.0006106870229007766,
+    "verdict": "TRUNG LẬP ↔️",
+    "target": 3623.070751321557,
+    "p10": 3462.9914365435166,
+    "p90": 3773.7840593238107,
+    "prob_up": 0.44666666666666666,
     "market_open": false,
     "trader_action": "closed"
   }
